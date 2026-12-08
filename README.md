@@ -6,6 +6,17 @@
 
 Prototype: 3D reconstruction and original gameplay. Synchronization is provisional. / Prototype : reconstruction 3D et images du jeu. Calage provisoire.
 
+## Screenshots / Captures d'écran
+
+**Editing Studio / Studio de montage**
+
+![Performance Lab editing studio with a Rocket League match / Studio de montage avec un match Rocket League](screenshots/studio.png)
+
+**Home screen / Accueil**
+
+![Performance Lab home screen / Accueil de Performance Lab](screenshots/home.png)
+
+
 ## English
 
 **Share the goal. See how it happened.**

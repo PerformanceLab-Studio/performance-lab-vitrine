@@ -8,8 +8,6 @@
 
 You’ve just scored in Rocket League. Performance Lab turns the highlight into a vertical Short with the original game audio, so you don’t have to scrub through a full 1v1 recording to find the play.
 
-[Watch the gameplay Short · Voir le Short](https://youtube.com/shorts/pnI8khEw4ZU)
-
 ### What Arena 3D adds
 
 A goal looks different from the other side of the pitch. We’re building Arena 3D to reconstruct the same play from replay data. The goal is to show the original gameplay alongside a second angle that makes it easier to follow the ball’s path, see where the cars were positioned, and read their speeds and distances as the play unfolds.

@@ -2,7 +2,7 @@
 
 [English](#english) · [Français](#français)
 
-[Watch the Arena 3D preview on YouTube / Voir le test Arena 3D sur YouTube](https://youtube.com/shorts/4b1aFKMEQUU)
+[Watch the Arena 3D preview on YouTube / Voir le test Arena 3D sur YouTube](https://youtube.com/shorts/ckoftnSnnNQ)
 
 Prototype: 3D reconstruction and original gameplay. Synchronization is provisional. / Prototype : reconstruction 3D et images du jeu. Calage provisoire.
 
